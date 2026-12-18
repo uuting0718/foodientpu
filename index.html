@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>北大吃什麼？NTPU FOODIE MAP</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Top Navigation Bar -->
+  <header class="topbar">
+    <div class="brand-area">
+      <div class="brand-logo" aria-hidden="true">
+        <svg viewBox="0 0 64 64" width="46" height="46">
+          <circle cx="32" cy="34" r="26" fill="#FFE6B3" stroke="#5A3E2B" stroke-width="3"/>
+          <path d="M18 32c0-7 6-12 14-12s14 5 14 12" fill="#FFFDF8" stroke="#5A3E2B" stroke-width="3" stroke-linecap="round"/>
+          <path d="M16 32h32c0 10-7 16-16 16s-16-6-16-16z" fill="#F59E0B" stroke="#5A3E2B" stroke-width="3"/>
+          <circle cx="26" cy="39" r="2.2" fill="#5A3E2B"/>
+          <circle cx="38" cy="39" r="2.2" fill="#5A3E2B"/>
+          <path d="M29 42.5q3 3 6 0" fill="none" stroke="#5A3E2B" stroke-width="2.2" stroke-linecap="round"/>
+          <path d="M24 18c0-4 3-7 8-7s8 3 8 7" fill="#FFFDF8" stroke="#5A3E2B" stroke-width="2.6"/>
+        </svg>
+      </div>
+      <div class="brand-text">
+        <h1>北大吃什麼？</h1>
+        <p class="brand-sub">NTPU FOODIE MAP</p>
+      </div>
+    </div>
+
+    <div class="tagline">
+      今天，不知道吃什麼？<br />
+      <span>讓我們一起探索北大的美食地圖！</span>
+    </div>
+
+    <nav class="main-nav" aria-label="主要導覽">
+      <button class="nav-btn active" data-view="map">地圖探索</button>
+      <button class="nav-btn" data-view="ranking">美食排行榜</button>
+      <button class="nav-btn" data-view="recommend">今日推薦</button>
+      <button class="nav-btn" data-view="about">關於我們</button>
+    </nav>
+  </header>
+
+  <!-- Main Workspace -->
+  <main class="workspace" id="view-map">
+    <!-- Left Filter Sidebar -->
+    <aside class="sidebar card" aria-label="餐廳篩選條件">
+      <div class="search-box">
+        <svg viewBox="0 0 24 24" width="18" height="18" class="search-icon" fill="none" stroke="currentColor" stroke-width="2.5">
+          <circle cx="11" cy="11" r="7"/><line x1="20" y1="20" x2="16.2" y2="16.2"/>
+        </svg>
+        <input type="text" id="searchInput" placeholder="搜尋餐廳名稱或地址..." />
+      </div>
+
+      <div class="filter-group">
+        <div class="group-label">料理分類</div>
+        <div class="category-list" id="categoryList">
+          <button class="cat-btn active" data-cat="全部">全部料理</button>
+          <button class="cat-btn" data-cat="中式料理">中式料理</button>
+          <button class="cat-btn" data-cat="日式料理">日式料理</button>
+          <button class="cat-btn" data-cat="異國料理">異國料理</button>
+          <button class="cat-btn" data-cat="飲料甜點">飲料甜點</button>
+          <button class="cat-btn" data-cat="火鍋">火鍋</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="group-label">最低評分（已核對）</div>
+        <div class="pill-row" id="ratingFilter">
+          <button class="pill-btn active" data-rating="0">不限</button>
+          <button class="pill-btn" data-rating="4.5">4.5+</button>
+          <button class="pill-btn" data-rating="4.0">4.0+</button>
+          <button class="pill-btn" data-rating="3.5">3.5+</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="group-label">價格區間</div>
+        <div class="pill-row" id="priceFilter">
+          <button class="pill-btn active" data-price="all">不限</button>
+          <button class="pill-btn" data-price="$">$</button>
+          <button class="pill-btn" data-price="$$">$$</button>
+          <button class="pill-btn" data-price="$$$">$$$</button>
+        </div>
+      </div>
+
+      <div class="filter-group">
+        <div class="group-label">距離範圍（直線距離）</div>
+        <select id="distanceSelect" class="styled-select">
+          <option value="99">不限距離</option>
+          <option value="0.5">0.5 km 內</option>
+          <option value="1.0">1.0 km 內</option>
+          <option value="2.0">2.0 km 內</option>
+          <option value="5.0">5.0 km 內</option>
+        </select>
+        <p class="hint-text">※ 以北大三峽校區為中心計算直線距離，非實際騎車時間。</p>
+      </div>
+
+      <button id="clearFiltersBtn" class="btn-primary-orange">清除篩選條件</button>
+    </aside>
+
+    <!-- Center Map Panel -->
+    <section class="map-panel card" aria-label="互動式餐廳地圖">
+      <div class="map-bubble" id="mapBubble">
+        載入中...
+      </div>
+      <div id="map"></div>
+    </section>
+
+    <!-- Right Restaurant Detail Card -->
+    <aside class="detail-panel card" id="detailPanel" aria-label="餐廳詳細資訊">
+      <div class="detail-placeholder">
+        <p>點擊地圖上的標記或下方推薦卡片，查看餐廳詳細資訊與評論整理。</p>
+      </div>
+    </aside>
+  </main>
+
+  <!-- Secondary View: Ranking -->
+  <section class="subpage card hidden" id="view-ranking">
+    <div class="subpage-header">
+      <h2>美食排行榜</h2>
+      <p>依已核對的 Google 評分由高至低排序；尚未核對之餐廳將列於後方，絕不捏造分數。</p>
+    </div>
+    <div class="table-wrap">
+      <table class="ranking-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>店名</th>
+            <th>料理類型</th>
+            <th>價格</th>
+            <th>直線距離</th>
+            <th>Google 評分</th>
+            <th>評分來源</th>
+            <th>操作</th>
+          </tr>
+        </thead>
+        <tbody id="rankingBody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Secondary View: About -->
+  <section class="subpage card hidden" id="view-about">
+    <div class="subpage-header">
+      <h2>關於 NTPU FOODIE MAP</h2>
+      <p>專為國立臺北大學三峽校區學生打造的零付費、開源、資料誠實的美食探索平台。</p>
+    </div>
+    <div class="about-grid">
+      <div class="about-box">
+        <h3>資料真實性原則</h3>
+        <p>本網站不捏造餐廳、不捏造 Google 評分、不捏造評論數與消費者評論。所有未完成核對之欄位均明確標示「尚未核對」或「評論資料不足」。</p>
+      </div>
+      <div class="about-box">
+        <h3>距離計算說明</h3>
+        <p>地圖距離均以北大三峽校區中心點（24.9438, 121.3679）採用 Haversine 公式計算之<strong>直線距離</strong>，不偽裝為精確騎車時間。</p>
+      </div>
+      <div class="about-box">
+        <h3>合法資料來源與更新</h3>
+        <p>使用 OpenStreetMap / Overpass API 免費公開圖資與人工核對 CSV（<code>restaurant_rating_check.csv</code>），搭配 Google Colab Notebook 一鍵重新產生靜態網站並部署至 GitHub Pages。</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bottom Recommendations + Stats Row -->
+  <section class="bottom-row" id="recommendSection">
+    <div class="recommend-card card">
+      <div class="rec-header">
+        <h2>探索推薦</h2>
+        <div class="rec-tabs" id="recTabs">
+          <button class="rec-tab active" data-tab="today">今日推薦</button>
+          <button class="rec-tab" data-tab="rating">高評價</button>
+          <button class="rec-tab" data-tab="budget">平價推薦</button>
+          <button class="rec-tab" data-tab="lunch">午餐推薦</button>
+          <button class="rec-tab" data-tab="dinner">晚餐推薦</button>
+        </div>
+      </div>
+      <div class="rec-grid" id="recGrid"></div>
+    </div>
+
+    <div class="stats-card card">
+      <h2>北大美食地圖統計</h2>
+      <div class="stats-grid">
+        <div class="stat-item">
+          <span class="stat-value" id="statTotal">0</span>
+          <span class="stat-label">家餐廳</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value" id="statVerified">0</span>
+          <span class="stat-label">已核對評分</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value" id="statAbove35">0</span>
+          <span class="stat-label">3.5 星以上</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-value" id="statAvg">—</span>
+          <span class="stat-label">有效平均評分</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <p>北大吃什麼？NTPU FOODIE MAP ｜ 地圖圖資 © OpenStreetMap contributors ｜ 零付費靜態網站，可部署於 GitHub Pages</p>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

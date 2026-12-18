@@ -1,0 +1,51 @@
+﻿id,店名,地址,緯度,經度,Google評分,評論數,評分來源,評分核對日期,料理類型,價格區間,距離_km,正面評價,負面評價,AI推薦理由,樣本數,Google Maps連結,資料來源
+ntpu-001,八方雲集 三峽學勤店,新北市三峽區學勤路388號,24.9442,121.3728,,,尚未核對,,中式料理,$,0.5,,,,0,https://www.google.com/maps/search/?api=1&query=八方雲集+三峽學勤店+新北市三峽區學勤路388號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-002,四海遊龍 三峽大學店,新北市三峽區大學路124號,24.9431,121.3712,,,尚未核對,,中式料理,$,0.34,,,,0,https://www.google.com/maps/search/?api=1&query=四海遊龍+三峽大學店+新北市三峽區大學路124號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-003,三媽臭臭鍋 三峽學勤店,新北市三峽區學勤路376號,24.944,121.3725,,,尚未核對,,火鍋,$,0.46,,,,0,https://www.google.com/maps/search/?api=1&query=三媽臭臭鍋+三峽學勤店+新北市三峽區學勤路376號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-004,老先覺功夫窯燒鍋 三峽大學店,新北市三峽區大學路152號,24.9435,121.3722,,,尚未核對,,火鍋,$$,0.43,,,,0,https://www.google.com/maps/search/?api=1&query=老先覺功夫窯燒鍋+三峽大學店+新北市三峽區大學路152號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-005,爭鮮迴轉壽司 三峽學勤店,新北市三峽區學勤路390號,24.9444,121.3731,,,尚未核對,,日式料理,$$,0.53,,,,0,https://www.google.com/maps/search/?api=1&query=爭鮮迴轉壽司+三峽學勤店+新北市三峽區學勤路390號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-006,すき家 Sukiya 三峽大學店,新北市三峽區大學路140號,24.9433,121.3717,,,尚未核對,,日式料理,$,0.39,,,,0,https://www.google.com/maps/search/?api=1&query=すき家+Sukiya+三峽大學店+新北市三峽區大學路140號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-007,麥當勞 三峽大學店,新北市三峽區大學路108號,24.9428,121.3705,,,尚未核對,,異國料理,$,0.28,,,,0,https://www.google.com/maps/search/?api=1&query=麥當勞+三峽大學店+新北市三峽區大學路108號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-008,摩斯漢堡 三峽學勤店,新北市三峽區學勤路368號,24.9438,121.372,,,尚未核對,,異國料理,$$,0.41,,,,0,https://www.google.com/maps/search/?api=1&query=摩斯漢堡+三峽學勤店+新北市三峽區學勤路368號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-009,星巴克 三峽學勤門市,新北市三峽區學勤路396號,24.9446,121.3735,,,尚未核對,,飲料甜點,$$,0.57,,,,0,https://www.google.com/maps/search/?api=1&query=星巴克+三峽學勤門市+新北市三峽區學勤路396號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-010,路易莎咖啡 三峽北大門市,新北市三峽區大學路116號,24.9429,121.3709,,,尚未核對,,飲料甜點,$,0.32,,,,0,https://www.google.com/maps/search/?api=1&query=路易莎咖啡+三峽北大門市+新北市三峽區大學路116號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-011,五十嵐 三峽學勤店,新北市三峽區學勤路358號,24.9436,121.3718,,,尚未核對,,飲料甜點,$,0.39,,,,0,https://www.google.com/maps/search/?api=1&query=五十嵐+三峽學勤店+新北市三峽區學勤路358號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-012,迷客夏 三峽大學店,新北市三峽區大學路132號,24.9432,121.3714,,,尚未核對,,飲料甜點,$,0.36,,,,0,https://www.google.com/maps/search/?api=1&query=迷客夏+三峽大學店+新北市三峽區大學路132號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-013,可不可熟成紅茶 三峽北大店,新北市三峽區國際一街18號,24.9452,121.3719,,,尚未核對,,飲料甜點,$,0.43,,,,0,https://www.google.com/maps/search/?api=1&query=可不可熟成紅茶+三峽北大店+新北市三峽區國際一街18號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-014,清心福全 三峽學勤店,新北市三峽區學勤路340號,24.9433,121.3711,,,尚未核對,,飲料甜點,$,0.33,,,,0,https://www.google.com/maps/search/?api=1&query=清心福全+三峽學勤店+新北市三峽區學勤路340號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-015,Mr. Wish 鮮果茶飲 三峽北大店,新北市三峽區大觀路42號,24.9421,121.3715,,,尚未核對,,飲料甜點,$,0.41,,,,0,https://www.google.com/maps/search/?api=1&query=Mr.+Wish+鮮果茶飲+三峽北大店+新北市三峽區大觀路42號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-016,大埔鐵板燒 三峽大學店,新北市三峽區大學路148號,24.9434,121.372,,,尚未核對,,中式料理,$$,0.42,,,,0,https://www.google.com/maps/search/?api=1&query=大埔鐵板燒+三峽大學店+新北市三峽區大學路148號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-017,孫東寶台式牛排教父 三峽學勤店,新北市三峽區學勤路380號,24.9441,121.3726,,,尚未核對,,異國料理,$$,0.48,,,,0,https://www.google.com/maps/search/?api=1&query=孫東寶台式牛排教父+三峽學勤店+新北市三峽區學勤路380號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-018,薩莉亞 Saizeriya 三峽學勤店,新北市三峽區學勤路392號,24.9445,121.3732,,,尚未核對,,異國料理,$$,0.54,,,,0,https://www.google.com/maps/search/?api=1&query=薩莉亞+Saizeriya+三峽學勤店+新北市三峽區學勤路392號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-019,拿坡里披薩 三峽學勤店,新北市三峽區學勤路352號,24.9435,121.3716,,,尚未核對,,異國料理,$$,0.37,,,,0,https://www.google.com/maps/search/?api=1&query=拿坡里披薩+三峽學勤店+新北市三峽區學勤路352號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-020,必勝客 三峽復興店,新北市三峽區復興路112號,24.9378,121.3702,,,尚未核對,,異國料理,$$,0.71,,,,0,https://www.google.com/maps/search/?api=1&query=必勝客+三峽復興店+新北市三峽區復興路112號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-021,肯德基 三峽復興店,新北市三峽區復興路120號,24.9375,121.3705,,,尚未核對,,異國料理,$,0.75,,,,0,https://www.google.com/maps/search/?api=1&query=肯德基+三峽復興店+新北市三峽區復興路120號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-022,SUBWAY 三峽大學店,新北市三峽區大學路110號,24.9428,121.3706,,,尚未核對,,異國料理,$,0.29,,,,0,https://www.google.com/maps/search/?api=1&query=SUBWAY+三峽大學店+新北市三峽區大學路110號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-023,早安美芝城 三峽學勤店,新北市三峽區學勤路332號,24.9431,121.3708,,,尚未核對,,中式料理,$,0.3,,,,0,https://www.google.com/maps/search/?api=1&query=早安美芝城+三峽學勤店+新北市三峽區學勤路332號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-024,拉亞漢堡 三峽國際店,新北市三峽區國際二街25號,24.9459,121.3724,,,尚未核對,,異國料理,$,0.51,,,,0,https://www.google.com/maps/search/?api=1&query=拉亞漢堡+三峽國際店+新北市三峽區國際二街25號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-025,Q Burger 三峽大觀店,新北市三峽區大觀路36號,24.9419,121.3713,,,尚未核對,,異國料理,$,0.4,,,,0,https://www.google.com/maps/search/?api=1&query=Q+Burger+三峽大觀店+新北市三峽區大觀路36號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-026,弘爺漢堡 三峽復興店,新北市三峽區復興路88號,24.9384,121.3698,,,尚未核對,,異國料理,$,0.63,,,,0,https://www.google.com/maps/search/?api=1&query=弘爺漢堡+三峽復興店+新北市三峽區復興路88號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-027,石二鍋 三峽學勤店,新北市三峽區學勤路398號,24.9447,121.3736,,,尚未核對,,火鍋,$$,0.58,,,,0,https://www.google.com/maps/search/?api=1&query=石二鍋+三峽學勤店+新北市三峽區學勤路398號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-028,錢都日式涮涮鍋 三峽學勤店,新北市三峽區學勤路360號,24.9437,121.3719,,,尚未核對,,火鍋,$$,0.4,,,,0,https://www.google.com/maps/search/?api=1&query=錢都日式涮涮鍋+三峽學勤店+新北市三峽區學勤路360號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-029,小蒙牛頂級麻辣養生鍋 三峽店,新北市三峽區學勤路402號,24.9449,121.3739,,,尚未核對,,火鍋,$$$,0.62,,,,0,https://www.google.com/maps/search/?api=1&query=小蒙牛頂級麻辣養生鍋+三峽店+新北市三峽區學勤路402號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-030,築間幸福鍋物 三峽學勤店,新北市三峽區學勤路384號,24.9442,121.3727,,,尚未核對,,火鍋,$$$,0.49,,,,0,https://www.google.com/maps/search/?api=1&query=築間幸福鍋物+三峽學勤店+新北市三峽區學勤路384號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-031,藏壽司 三峽學勤店,新北市三峽區學勤路410號,24.9451,121.3742,,,尚未核對,,日式料理,$$,0.65,,,,0,https://www.google.com/maps/search/?api=1&query=藏壽司+三峽學勤店+新北市三峽區學勤路410號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-032,大戶屋 Ootoya 三峽北大店,新北市三峽區學勤路408號,24.945,121.374,,,尚未核對,,日式料理,$$$,0.63,,,,0,https://www.google.com/maps/search/?api=1&query=大戶屋+Ootoya+三峽北大店+新北市三峽區學勤路408號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-033,福勝亭 三峽學勤店,新北市三峽區學勤路370號,24.9439,121.3721,,,尚未核對,,日式料理,$$,0.42,,,,0,https://www.google.com/maps/search/?api=1&query=福勝亭+三峽學勤店+新北市三峽區學勤路370號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-034,定時8 三峽大學店,新北市三峽區大學路136號,24.9433,121.3715,,,尚未核對,,日式料理,$$,0.37,,,,0,https://www.google.com/maps/search/?api=1&query=定時8+三峽大學店+新北市三峽區大學路136號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-035,吉野家 三峽復興店,新北市三峽區復興路96號,24.9382,121.37,,,尚未核對,,日式料理,$,0.66,,,,0,https://www.google.com/maps/search/?api=1&query=吉野家+三峽復興店+新北市三峽區復興路96號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-036,丸龜製麵 三峽學勤店,新北市三峽區學勤路394號,24.9446,121.3733,,,尚未核對,,日式料理,$,0.55,,,,0,https://www.google.com/maps/search/?api=1&query=丸龜製麵+三峽學勤店+新北市三峽區學勤路394號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-037,鬍鬚張魯肉飯 三峽學勤店,新北市三峽區學勤路348號,24.9434,121.3714,,,尚未核對,,中式料理,$,0.36,,,,0,https://www.google.com/maps/search/?api=1&query=鬍鬚張魯肉飯+三峽學勤店+新北市三峽區學勤路348號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-038,梁社漢排骨 三峽大學店,新北市三峽區大學路128號,24.9431,121.3713,,,尚未核對,,中式料理,$,0.35,,,,0,https://www.google.com/maps/search/?api=1&query=梁社漢排骨+三峽大學店+新北市三峽區大學路128號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-039,悟饕池上飯包 三峽復興店,新北市三峽區復興路76號,24.9388,121.3695,,,尚未核對,,中式料理,$,0.58,,,,0,https://www.google.com/maps/search/?api=1&query=悟饕池上飯包+三峽復興店+新北市三峽區復興路76號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-040,正忠排骨飯 三峽中華店,新北市三峽區中華路54號,24.9356,121.3718,,,尚未核對,,中式料理,$,0.99,,,,0,https://www.google.com/maps/search/?api=1&query=正忠排骨飯+三峽中華店+新北市三峽區中華路54號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-041,三商巧福 三峽學勤店,新北市三峽區學勤路364號,24.9437,121.372,,,尚未核對,,中式料理,$,0.41,,,,0,https://www.google.com/maps/search/?api=1&query=三商巧福+三峽學勤店+新北市三峽區學勤路364號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-042,頂呱呱 三峽大學店,新北市三峽區大學路120號,24.943,121.371,,,尚未核對,,異國料理,$,0.32,,,,0,https://www.google.com/maps/search/?api=1&query=頂呱呱+三峽大學店+新北市三峽區大學路120號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-043,CoCo都可 三峽國際店,新北市三峽區國際一街30號,24.9455,121.3722,,,尚未核對,,飲料甜點,$,0.47,,,,0,https://www.google.com/maps/search/?api=1&query=CoCo都可+三峽國際店+新北市三峽區國際一街30號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-044,鮮茶道 三峽復興店,新北市三峽區復興路104號,24.938,121.3701,,,尚未核對,,飲料甜點,$,0.68,,,,0,https://www.google.com/maps/search/?api=1&query=鮮茶道+三峽復興店+新北市三峽區復興路104號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-045,麻古茶坊 三峽學勤店,新北市三峽區學勤路356號,24.9436,121.3717,,,尚未核對,,飲料甜點,$,0.38,,,,0,https://www.google.com/maps/search/?api=1&query=麻古茶坊+三峽學勤店+新北市三峽區學勤路356號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-046,老賴茶棧 三峽大學店,新北市三峽區大學路144號,24.9434,121.3718,,,尚未核對,,飲料甜點,$,0.4,,,,0,https://www.google.com/maps/search/?api=1&query=老賴茶棧+三峽大學店+新北市三峽區大學路144號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-047,金三峽牛角 老街總店,新北市三峽區民權街63號,24.9342,121.3696,,,尚未核對,,飲料甜點,$,1.08,,,,0,https://www.google.com/maps/search/?api=1&query=金三峽牛角+老街總店+新北市三峽區民權街63號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-048,康喜軒金牛角 三峽老街店,新北市三峽區民權街44號,24.9345,121.3694,,,尚未核對,,飲料甜點,$,1.05,,,,0,https://www.google.com/maps/search/?api=1&query=康喜軒金牛角+三峽老街店+新北市三峽區民權街44號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-049,厚道飲食店 三峽老街店,新北市三峽區長福街10號,24.9351,121.3688,,,尚未核對,,中式料理,$$,0.97,,,,0,https://www.google.com/maps/search/?api=1&query=厚道飲食店+三峽老街店+新北市三峽區長福街10號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
+ntpu-050,東道飲食亭 三峽老街店,新北市三峽區仁愛街7號,24.9348,121.3685,,,尚未核對,,中式料理,$$,1.0,,,,0,https://www.google.com/maps/search/?api=1&query=東道飲食亭+三峽老街店+新北市三峽區仁愛街7號,公開街區座標參考（建議以 Colab Step 3 Overpass API 同步最新 OSM 資料）
